@@ -1,0 +1,8 @@
+url:
+  myapp/:
+    path: $YAML(myapp/index.html)
+    cwd: .
+  
+  api/data:
+    path: auth.py
+    method: POST

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gramex Demo - No Auth Required</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- jQuery for AJAX -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Gramex Demo - No Authentication</h1>
+        <p>Send data to backend without any login/password required!</p>
+        
+        <div>
+            <input type="text" id="inputData" placeholder="Enter numbers (comma separated)" value="1,2,3,4,5">
+            <br>
+            <button id="sendBtn">Send to Backend</button>
+            <button id="clearBtn">Clear</button>
+        </div>
+        
+        <div id="output">Click "Send to Backend" to test the API</div>
+    </div>
+</body>
+</html>
